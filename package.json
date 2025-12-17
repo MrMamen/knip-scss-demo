@@ -1,0 +1,15 @@
+{
+  "name": "knip-scss-partial-bug",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "knip": "knip"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "knip": "5.74.0",
+    "sass-embedded": "^1.96.0",
+    "typescript": "^5.7.0",
+    "vite": "^5.0.0"
+  }
+}

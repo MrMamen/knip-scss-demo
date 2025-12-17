@@ -1,0 +1,20 @@
+@use 'sass:map';
+@use 'variables';
+
+@function color($group, $color-name) {
+  @if not map.has-key(variables.$colors, $group) {
+    @error 'Color group `#{$group}` does not exist in the color map.';
+    @return map.get(variables.$colors-base, $group);
+  }
+
+  // Hent gruppen
+  $color-group: map.get(variables.$colors, $group);
+
+  // Sjekk om fargen finnes i gruppen
+  @if not map.has-key($color-group, $color-name) {
+    @error 'Color `#{$color-name}` does not exist in the `#{$group}` group.';
+  }
+
+  // Returner fargen
+  @return map.get($color-group, $color-name);
+}

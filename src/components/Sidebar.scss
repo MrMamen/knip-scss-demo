@@ -1,0 +1,17 @@
+@use 'sass/utilities/functions';
+@use 'sass/utilities/mixins';
+
+.sidebar {
+  background-color: functions.color(card, bg);
+  padding: 20px;
+  width: 250px;
+
+  @include mixins.mobile {
+    width: 100%;
+    padding: 10px;
+  }
+
+  @include mixins.desktop {
+    width: 300px;
+  }
+}

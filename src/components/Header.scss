@@ -1,0 +1,18 @@
+@use 'sass/utilities/functions';
+@use 'sass/utilities/mixins';
+
+.header {
+  background-color: functions.color(general, bg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+
+  @include mixins.mobile {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  @include mixins.desktop {
+    padding: 30px 50px;
+  }
+}

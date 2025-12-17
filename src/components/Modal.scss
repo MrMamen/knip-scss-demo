@@ -1,0 +1,18 @@
+@use 'sass/utilities/functions';
+@use 'sass/utilities/mixins';
+
+.modal {
+  background-color: functions.color(card, bg);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+
+  @include mixins.mobile {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  @include mixins.small {
+    padding: 15px;
+  }
+}
