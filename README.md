@@ -7,17 +7,18 @@ Knip cannot resolve Sass partials (files with `_` prefix) when using `@use` stat
 ## Structure
 
 ```
-src/
-├── index.tsx
-├── App.tsx                     # Imports styles.scss
-├── styles.scss                 # @use 'sass/utilities/functions' (no _)
-├── components/                 # 2 component SCSS files
-│   ├── Button.scss             # @use 'sass/utilities/functions', etc.
-│   └── Card.scss
-└── sass/utilities/
-    ├── _functions.scss         # ← Partial with _ prefix
-    ├── _mixins.scss            # ← Partial with _ prefix (1 mixin)
-    └── _variables.scss         # ← Partial with _ prefix (4 colors)
+├── index.html                  # Vite entry point
+├── src/
+│   ├── index.tsx               # React entry point
+│   ├── App.tsx                 # Imports styles.scss
+│   ├── styles.scss             # @use 'sass/utilities/functions' (no _)
+│   ├── components/             # 2 component SCSS files
+│   │   ├── Button.scss         # @use 'sass/utilities/functions', etc.
+│   │   └── Card.scss
+│   └── sass/utilities/
+│       ├── _functions.scss     # ← Partial with _ prefix
+│       ├── _mixins.scss        # ← Partial with _ prefix (1 mixin)
+│       └── _variables.scss     # ← Partial with _ prefix (4 colors)
 ```
 
 ## Reproduction Steps
