@@ -3,21 +3,3 @@
     @content;
   }
 }
-
-@mixin desktop {
-  @media (width >= 1000px) {
-    @content;
-  }
-}
-
-@mixin short {
-  @media (height <= 900px) {
-    @content;
-  }
-}
-
-@mixin small {
-  @media (width <= 600px) {
-    @content;
-  }
-}

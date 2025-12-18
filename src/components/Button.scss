@@ -1,10 +1,8 @@
 @use 'sass/utilities/functions';
-@use 'sass/utilities/variables';
 @use 'sass/utilities/mixins';
 
 .button {
   background-color: functions.color(button, primary-bg);
-  border: 1px solid functions.color(button, primary-border);
   padding: 10px 20px;
   cursor: pointer;
 

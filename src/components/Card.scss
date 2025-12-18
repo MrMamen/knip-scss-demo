@@ -7,11 +7,6 @@
   padding: 20px;
   border-radius: 8px;
 
-  &__title {
-    background-color: functions.color(card, title-bg);
-    padding: 10px;
-  }
-
   @include mixins.mobile {
     padding: 10px;
   }

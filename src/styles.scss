@@ -1,18 +1,9 @@
 @use 'sass/utilities/functions';
-@use 'sass/utilities/variables';
 @use 'sass/utilities/mixins';
 
 // Import component styles
 @use 'components/Button.scss';
 @use 'components/Card.scss';
-@use 'components/Input.scss';
-@use 'components/Modal.scss';
-@use 'components/Header.scss';
-@use 'components/Footer.scss';
-@use 'components/Sidebar.scss';
-@use 'components/Table.scss';
-@use 'components/Form.scss';
-@use 'components/Navigation.scss';
 
 body {
   background-color: functions.color(general, bg);
@@ -22,9 +13,5 @@ body {
 
   @include mixins.mobile {
     font-size: 14px;
-  }
-
-  @include mixins.desktop {
-    font-size: 16px;
   }
 }

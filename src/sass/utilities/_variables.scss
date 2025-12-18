@@ -2,58 +2,21 @@
 
 $colors-base: (
   white: #fefefe,
-  black: #000,
-  oslo-dark-blue: #336084,
-  alert-red: #96281c,
-  important-red: #ff8274,
-  status-green: #43f8b6,
-  status-yellow: #f9c66b,
-  selected-green: #c7f6c9,
-  action-yellow: #f9c66b,
+  yellow: #f9c66b,
   light-yellow: #f9ddab,
-  icon-color: #2a2859,
-  beige: #f8f0dd,
-  dark-sand: #d0bfae,
-  light-grey: #6e6e6e,
-  disabled-text: #aeaeae,
-  disabled-bg: #e8e8e8,
-  text-primary: #121212,
-  shadow: #00000029,
-  alt-rosa: #f5e4ff,
-  light-blue: #deeef7,
-  active-bg: #fad0cb
+  shadow: #00000029
 );
+
 $colors: (
-  input: (
-    bg: map.get($colors-base, beige),
-    focus: map.get($colors-base, light-blue),
-    selected: map.get($colors-base, action-yellow),
-    accent: map.get($colors-base, action-yellow),
-    disabled: map.get($colors-base, disabled-text),
-    text: map.get($colors-base, black),
-    bottom-line: #4f4f4f,
-    error: map.get($colors-base, alert-red)
-  ),
   button: (
-    primary-bg: map.get($colors-base, action-yellow),
-    primary-border: map.get($colors-base, action-yellow),
-    hover: map.get($colors-base, light-yellow),
-    secondary-border: #2c2c2c,
-    destructive-bg: map.get($colors-base, important-red),
-    destructive-border: map.get($colors-base, important-red),
-    selected-bg: map.get($colors-base, selected-green),
-    unselected-bg: map.get($colors-base, beige),
-    disabled-bg: map.get($colors-base, light-grey),
-    active: map.get($colors-base, active-bg)
+    primary-bg: map.get($colors-base, yellow),
+    hover: map.get($colors-base, light-yellow)
   ),
   card: (
     bg: map.get($colors-base, white),
-    subject-bg: map.get($colors-base, beige),
-    title-bg: map.get($colors-base, light-yellow),
     shadow: map.get($colors-base, shadow)
   ),
   general: (
-    bg: #f4f4f4,
-    login-bg: map.get($colors-base, light-yellow)
+    bg: #f4f4f4
   )
 );

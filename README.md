@@ -11,14 +11,13 @@ src/
 ├── index.tsx
 ├── App.tsx                     # Imports styles.scss
 ├── styles.scss                 # @use 'sass/utilities/functions' (no _)
-├── components/                 # 10 component SCSS files
+├── components/                 # 2 component SCSS files
 │   ├── Button.scss             # @use 'sass/utilities/functions', etc.
-│   ├── Card.scss
-│   └── ...
+│   └── Card.scss
 └── sass/utilities/
     ├── _functions.scss         # ← Partial with _ prefix
-    ├── _mixins.scss            # ← Partial with _ prefix
-    └── _variables.scss         # ← Partial with _ prefix
+    ├── _mixins.scss            # ← Partial with _ prefix (1 mixin)
+    └── _variables.scss         # ← Partial with _ prefix (4 colors)
 ```
 
 ## Reproduction Steps
@@ -39,11 +38,13 @@ src/sass/utilities/_functions.scss
 src/sass/utilities/_mixins.scss
 src/sass/utilities/_variables.scss
 
-Unresolved imports (24)
+Unresolved imports (6)
 ./sass/utilities/functions  src/components/Button.scss:1:17
-./sass/utilities/variables  src/components/Button.scss:2:17
-./sass/utilities/mixins     src/components/Button.scss:3:17
-...
+./sass/utilities/mixins     src/components/Button.scss:2:17
+./sass/utilities/functions  src/components/Card.scss:1:17
+./sass/utilities/mixins     src/components/Card.scss:2:17
+./sass/utilities/functions  src/styles.scss:1:17
+./sass/utilities/mixins     src/styles.scss:2:17
 ```
 
 ### Test with knip 5.71.0 (WORKING - before SCSS support)
