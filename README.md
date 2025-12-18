@@ -40,12 +40,12 @@ src/sass/utilities/_mixins.scss
 src/sass/utilities/_variables.scss
 
 Unresolved imports (6)
-./sass/utilities/functions  src/components/Button.scss:1:17
-./sass/utilities/mixins     src/components/Button.scss:2:17
-./sass/utilities/functions  src/components/Card.scss:1:17
-./sass/utilities/mixins     src/components/Card.scss:2:17
-./sass/utilities/functions  src/styles.scss:1:17
-./sass/utilities/mixins     src/styles.scss:2:17
+../sass/utilities/functions  src/components/Button.scss:1:17
+../sass/utilities/mixins     src/components/Button.scss:2:17
+../sass/utilities/functions  src/components/Card.scss:1:17
+../sass/utilities/mixins     src/components/Card.scss:2:17
+./sass/utilities/functions   src/styles.scss:1:17
+./sass/utilities/mixins      src/styles.scss:2:17
 ```
 
 ### Test with knip 5.71.0 (WORKING - before SCSS support)
@@ -60,26 +60,26 @@ yarn knip
 
 ## Root Cause
 
-**Sass convention:** `@use 'sass/utilities/functions'` should automatically find `_functions.scss`
+**Sass convention:** `@use '../sass/utilities/functions'` should automatically find `_functions.scss`
 
 **Knip behavior:** Only looks for `functions.scss`, never tries `_functions.scss`
 
 In `node_modules/knip/dist/compilers/scss.js`, knip converts SCSS `@use` statements to JavaScript imports:
 ```scss
-@use './sass/utilities/functions'
+@use '../sass/utilities/functions'
 ```
 ↓
 ```js
-import _$0 from './sass/utilities/functions'
+import _$0 from '../sass/utilities/functions'
 ```
 
 The JavaScript module resolver tries:
-- `./sass/utilities/functions.js` ❌
-- `./sass/utilities/functions.ts` ❌
-- `./sass/utilities/functions/index.js` ❌
+- `../sass/utilities/functions.js` ❌
+- `../sass/utilities/functions.ts` ❌
+- `../sass/utilities/functions/index.js` ❌
 
 But **never** tries:
-- `./sass/utilities/_functions.scss` ✅ (Sass partial convention)
+- `../sass/utilities/_functions.scss` ✅ (Sass partial convention)
 
 ## Fix Needed
 

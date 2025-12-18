@@ -1,5 +1,5 @@
-@use 'sass/utilities/functions';
-@use 'sass/utilities/mixins';
+@use '../sass/utilities/functions';
+@use '../sass/utilities/mixins';
 
 .button {
   background-color: functions.color(button, primary-bg);

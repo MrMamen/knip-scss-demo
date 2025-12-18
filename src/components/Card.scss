@@ -1,5 +1,5 @@
-@use 'sass/utilities/functions';
-@use 'sass/utilities/mixins';
+@use '../sass/utilities/functions';
+@use '../sass/utilities/mixins';
 
 .card {
   background-color: functions.color(card, bg);

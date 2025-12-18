@@ -1,9 +1,8 @@
-@use 'sass/utilities/functions';
-@use 'sass/utilities/mixins';
+@use './sass/utilities/functions';
+@use './sass/utilities/mixins';
 
 // Import component styles
-@use 'components/Button.scss';
-@use 'components/Card.scss';
+@use './components/Card.scss';
 
 body {
   background-color: functions.color(general, bg);
